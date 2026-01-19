@@ -1,0 +1,4 @@
+# DDNS-Go Configuration
+# 此文件为默认配置文件模板，安装后位于模块目录
+# 您可以在此预先配置 DNS 服务商信息，或通过 Web 界面 (http://localhost:9876) 进行配置
+# 配置修改后需重启模块或点击 Action 生效
